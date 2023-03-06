@@ -1,0 +1,17 @@
+# macOS clutter
+.DS_Store
+
+build/
+dist/
+
+.env
+*.log
+
+AGENTS.md
+
+__pycache__/
+venv/
+
+# IDE
+*.iml
+.vscode/
