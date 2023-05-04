@@ -1,0 +1,11 @@
+# Lightweight schedule for the automation to reference
+steps:
+  - time: "22:30"
+    cue: "prepare closing notes"
+    action: "open journal"
+  - time: "22:55"
+    cue: "run status report"
+    action: "render nightly summary"
+  - time: "23:10"
+    cue: "shutdown signal"
+    action: "collect device logs"
